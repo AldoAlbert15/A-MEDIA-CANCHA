@@ -1,296 +1,8 @@
 {
-  "date": "2026-11-28",
-  "updated_at": "2026-11-28T14:13:49.488890-05:00",
+  "date": "2026-11-29",
+  "updated_at": "2026-11-29T02:37:09.001005-05:00",
   "source": "football-data.org",
   "matches": [
-    {
-      "fixture": {
-        "id": 575350,
-        "date": "2026-10-14T16:45:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 2016,
-          "name": "LASK Linz",
-          "logo": "https://crests.football-data.org/2016.png"
-        },
-        "away": {
-          "id": 64,
-          "name": "Liverpool FC",
-          "logo": "https://crests.football-data.org/64.png"
-        }
-      },
-      "goals": {
-        "home": 3,
-        "away": 6
-      },
-      "league": {
-        "id": "CL",
-        "name": "UEFA Champions League",
-        "country": "",
-        "round": 2
-      }
-    },
-    {
-      "fixture": {
-        "id": 575351,
-        "date": "2026-10-14T16:45:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 675,
-          "name": "Feyenoord Rotterdam",
-          "logo": "https://crests.football-data.org/675.png"
-        },
-        "away": {
-          "id": 7397,
-          "name": "Como 1907",
-          "logo": "https://crests.football-data.org/7397.png"
-        }
-      },
-      "goals": {
-        "home": 3,
-        "away": 2
-      },
-      "league": {
-        "id": "CL",
-        "name": "UEFA Champions League",
-        "country": "",
-        "round": 2
-      }
-    },
-    {
-      "fixture": {
-        "id": 575352,
-        "date": "2026-10-14T19:00:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 100,
-          "name": "AS Roma",
-          "logo": "https://crests.football-data.org/100.png"
-        },
-        "away": {
-          "id": 86,
-          "name": "Real Madrid CF",
-          "logo": "https://crests.football-data.org/86.png"
-        }
-      },
-      "goals": {
-        "home": 3,
-        "away": 4
-      },
-      "league": {
-        "id": "CL",
-        "name": "UEFA Champions League",
-        "country": "",
-        "round": 2
-      }
-    },
-    {
-      "fixture": {
-        "id": 575353,
-        "date": "2026-10-14T19:00:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 65,
-          "name": "Manchester City FC",
-          "logo": "https://crests.football-data.org/65.png"
-        },
-        "away": {
-          "id": 524,
-          "name": "Paris Saint-Germain FC",
-          "logo": "https://crests.football-data.org/524.png"
-        }
-      },
-      "goals": {
-        "home": 2,
-        "away": 4
-      },
-      "league": {
-        "id": "CL",
-        "name": "UEFA Champions League",
-        "country": "",
-        "round": 2
-      }
-    },
-    {
-      "fixture": {
-        "id": 575354,
-        "date": "2026-10-14T19:00:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 5721,
-          "name": "FK Bodø/Glimt",
-          "logo": "https://crests.football-data.org/5721.png"
-        },
-        "away": {
-          "id": 4,
-          "name": "Borussia Dortmund",
-          "logo": "https://crests.football-data.org/4.png"
-        }
-      },
-      "goals": {
-        "home": 1,
-        "away": 0
-      },
-      "league": {
-        "id": "CL",
-        "name": "UEFA Champions League",
-        "country": "",
-        "round": 2
-      }
-    },
-    {
-      "fixture": {
-        "id": 575355,
-        "date": "2026-10-14T19:00:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 58,
-          "name": "Aston Villa FC",
-          "logo": "https://crests.football-data.org/58.png"
-        },
-        "away": {
-          "id": 613,
-          "name": "Fenerbahçe SK",
-          "logo": "https://crests.football-data.org/613.png"
-        }
-      },
-      "goals": {
-        "home": 6,
-        "away": 0
-      },
-      "league": {
-        "id": "CL",
-        "name": "UEFA Champions League",
-        "country": "",
-        "round": 2
-      }
-    },
-    {
-      "fixture": {
-        "id": 575356,
-        "date": "2026-10-14T19:00:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 90,
-          "name": "Real Betis Balompié",
-          "logo": "https://crests.football-data.org/90.png"
-        },
-        "away": {
-          "id": 503,
-          "name": "FC Porto",
-          "logo": "https://crests.football-data.org/503.png"
-        }
-      },
-      "goals": {
-        "home": 3,
-        "away": 2
-      },
-      "league": {
-        "id": "CL",
-        "name": "UEFA Champions League",
-        "country": "",
-        "round": 2
-      }
-    },
-    {
-      "fixture": {
-        "id": 575357,
-        "date": "2026-10-14T19:00:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 1887,
-          "name": "FK Shakhtar Donetsk",
-          "logo": "https://crests.football-data.org/1887.png"
-        },
-        "away": {
-          "id": 1899,
-          "name": "PAE AEK",
-          "logo": "https://crests.football-data.org/1899.png"
-        }
-      },
-      "goals": {
-        "home": 3,
-        "away": 1
-      },
-      "league": {
-        "id": "CL",
-        "name": "UEFA Champions League",
-        "country": "",
-        "round": 2
-      }
-    },
-    {
-      "fixture": {
-        "id": 575358,
-        "date": "2026-10-14T19:00:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 7509,
-          "name": "ŠK Slovan Bratislava",
-          "logo": "https://crests.football-data.org/7509.png"
-        },
-        "away": {
-          "id": 10,
-          "name": "VfB Stuttgart",
-          "logo": "https://crests.football-data.org/10.png"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 3
-      },
-      "league": {
-        "id": "CL",
-        "name": "UEFA Champions League",
-        "country": "",
-        "round": 2
-      }
-    },
     {
       "fixture": {
         "id": 565828,
@@ -7336,8 +7048,8 @@
         "id": 565870,
         "date": "2026-11-28T17:30:00Z",
         "status": {
-          "short": "LIVE",
-          "long": "IN_PLAY"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -7368,8 +7080,8 @@
         "id": 560653,
         "date": "2026-11-28T17:30:00Z",
         "status": {
-          "short": "LIVE",
-          "long": "IN_PLAY"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -7400,8 +7112,8 @@
         "id": 558518,
         "date": "2026-11-28T19:45:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -7417,8 +7129,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 0
       },
       "league": {
         "id": "SA",
@@ -8799,6 +8511,294 @@
       "league": {
         "id": "PL",
         "name": "Premier League",
+        "country": "",
+        "round": 14
+      }
+    },
+    {
+      "fixture": {
+        "id": 558499,
+        "date": "2026-12-06T11:30:00Z",
+        "status": {
+          "short": "NS",
+          "long": "TIMED"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 107,
+          "name": "Genoa CFC",
+          "logo": "https://crests.football-data.org/107.png"
+        },
+        "away": {
+          "id": 586,
+          "name": "Torino FC",
+          "logo": "https://crests.football-data.org/586.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "league": {
+        "id": "SA",
+        "name": "Serie A",
+        "country": "",
+        "round": 14
+      }
+    },
+    {
+      "fixture": {
+        "id": 558504,
+        "date": "2026-12-06T14:00:00Z",
+        "status": {
+          "short": "NS",
+          "long": "TIMED"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 110,
+          "name": "SS Lazio",
+          "logo": "https://crests.football-data.org/110.png"
+        },
+        "away": {
+          "id": 102,
+          "name": "Atalanta BC",
+          "logo": "https://crests.football-data.org/102.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "league": {
+        "id": "SA",
+        "name": "Serie A",
+        "country": "",
+        "round": 14
+      }
+    },
+    {
+      "fixture": {
+        "id": 560675,
+        "date": "2026-12-06T14:00:00Z",
+        "status": {
+          "short": "NS",
+          "long": "TIMED"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 67,
+          "name": "Newcastle United FC",
+          "logo": "https://crests.football-data.org/67.png"
+        },
+        "away": {
+          "id": 71,
+          "name": "Sunderland AFC",
+          "logo": "https://crests.football-data.org/71.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "league": {
+        "id": "PL",
+        "name": "Premier League",
+        "country": "",
+        "round": 14
+      }
+    },
+    {
+      "fixture": {
+        "id": 560681,
+        "date": "2026-12-06T14:00:00Z",
+        "status": {
+          "short": "NS",
+          "long": "TIMED"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 62,
+          "name": "Everton FC",
+          "logo": "https://crests.football-data.org/62.png"
+        },
+        "away": {
+          "id": 63,
+          "name": "Fulham FC",
+          "logo": "https://crests.football-data.org/63.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "league": {
+        "id": "PL",
+        "name": "Premier League",
+        "country": "",
+        "round": 14
+      }
+    },
+    {
+      "fixture": {
+        "id": 565876,
+        "date": "2026-12-06T14:30:00Z",
+        "status": {
+          "short": "NS",
+          "long": "TIMED"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 6,
+          "name": "FC Schalke 04",
+          "logo": "https://crests.football-data.org/6.png"
+        },
+        "away": {
+          "id": 4,
+          "name": "Borussia Dortmund",
+          "logo": "https://crests.football-data.org/4.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "league": {
+        "id": "BL1",
+        "name": "Bundesliga",
+        "country": "",
+        "round": 12
+      }
+    },
+    {
+      "fixture": {
+        "id": 565880,
+        "date": "2026-12-06T16:30:00Z",
+        "status": {
+          "short": "NS",
+          "long": "TIMED"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 719,
+          "name": "SV 07 Elversberg",
+          "logo": "https://crests.football-data.org/719.png"
+        },
+        "away": {
+          "id": 10,
+          "name": "VfB Stuttgart",
+          "logo": "https://crests.football-data.org/10.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "league": {
+        "id": "BL1",
+        "name": "Bundesliga",
+        "country": "",
+        "round": 12
+      }
+    },
+    {
+      "fixture": {
+        "id": 560672,
+        "date": "2026-12-06T16:30:00Z",
+        "status": {
+          "short": "NS",
+          "long": "TIMED"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 73,
+          "name": "Tottenham Hotspur FC",
+          "logo": "https://crests.football-data.org/73.png"
+        },
+        "away": {
+          "id": 57,
+          "name": "Arsenal FC",
+          "logo": "https://crests.football-data.org/57.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "league": {
+        "id": "PL",
+        "name": "Premier League",
+        "country": "",
+        "round": 14
+      }
+    },
+    {
+      "fixture": {
+        "id": 558500,
+        "date": "2026-12-06T17:00:00Z",
+        "status": {
+          "short": "NS",
+          "long": "TIMED"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 109,
+          "name": "Juventus FC",
+          "logo": "https://crests.football-data.org/109.png"
+        },
+        "away": {
+          "id": 115,
+          "name": "Udinese Calcio",
+          "logo": "https://crests.football-data.org/115.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "league": {
+        "id": "SA",
+        "name": "Serie A",
+        "country": "",
+        "round": 14
+      }
+    },
+    {
+      "fixture": {
+        "id": 558505,
+        "date": "2026-12-06T19:45:00Z",
+        "status": {
+          "short": "NS",
+          "long": "TIMED"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 98,
+          "name": "AC Milan",
+          "logo": "https://crests.football-data.org/98.png"
+        },
+        "away": {
+          "id": 112,
+          "name": "Parma Calcio 1913",
+          "logo": "https://crests.football-data.org/112.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "league": {
+        "id": "SA",
+        "name": "Serie A",
         "country": "",
         "round": 14
       }
