@@ -1,104 +1,8 @@
 {
-  "date": "2026-12-03",
-  "updated_at": "2026-12-03T02:39:17.859663-05:00",
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04T02:59:38.870272-05:00",
   "source": "football-data.org",
   "matches": [
-    {
-      "fixture": {
-        "id": 558576,
-        "date": "2026-10-19T16:30:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 5911,
-          "name": "AC Monza",
-          "logo": "https://crests.football-data.org/5911.png"
-        },
-        "away": {
-          "id": 104,
-          "name": "Cagliari Calcio",
-          "logo": "https://crests.football-data.org/104.png"
-        }
-      },
-      "goals": {
-        "home": 4,
-        "away": 0
-      },
-      "league": {
-        "id": "SA",
-        "name": "Serie A",
-        "country": "",
-        "round": 7
-      }
-    },
-    {
-      "fixture": {
-        "id": 558578,
-        "date": "2026-10-19T18:45:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 112,
-          "name": "Parma Calcio 1913",
-          "logo": "https://crests.football-data.org/112.png"
-        },
-        "away": {
-          "id": 586,
-          "name": "Torino FC",
-          "logo": "https://crests.football-data.org/586.png"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 3
-      },
-      "league": {
-        "id": "SA",
-        "name": "Serie A",
-        "country": "",
-        "round": 7
-      }
-    },
-    {
-      "fixture": {
-        "id": 560606,
-        "date": "2026-10-19T19:00:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 73,
-          "name": "Tottenham Hotspur FC",
-          "logo": "https://crests.football-data.org/73.png"
-        },
-        "away": {
-          "id": 1076,
-          "name": "Coventry City FC",
-          "logo": "https://crests.football-data.org/1076.png"
-        }
-      },
-      "goals": {
-        "home": 3,
-        "away": 1
-      },
-      "league": {
-        "id": "PL",
-        "name": "Premier League",
-        "country": "",
-        "round": 7
-      }
-    },
     {
       "fixture": {
         "id": 575359,
@@ -7080,8 +6984,8 @@
         "id": 560662,
         "date": "2026-12-03T20:00:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -7097,8 +7001,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "league": {
         "id": "PL",
@@ -8609,6 +8513,70 @@
         "name": "UEFA Champions League",
         "country": "",
         "round": 6
+      }
+    },
+    {
+      "fixture": {
+        "id": 565888,
+        "date": "2026-12-11T19:30:00Z",
+        "status": {
+          "short": "NS",
+          "long": "TIMED"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 7,
+          "name": "Hamburger SV",
+          "logo": "https://crests.football-data.org/7.png"
+        },
+        "away": {
+          "id": 6,
+          "name": "FC Schalke 04",
+          "logo": "https://crests.football-data.org/6.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "league": {
+        "id": "BL1",
+        "name": "Bundesliga",
+        "country": "",
+        "round": 13
+      }
+    },
+    {
+      "fixture": {
+        "id": 558491,
+        "date": "2026-12-11T19:45:00Z",
+        "status": {
+          "short": "NS",
+          "long": "TIMED"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 115,
+          "name": "Udinese Calcio",
+          "logo": "https://crests.football-data.org/115.png"
+        },
+        "away": {
+          "id": 470,
+          "name": "Frosinone Calcio",
+          "logo": "https://crests.football-data.org/470.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "league": {
+        "id": "SA",
+        "name": "Serie A",
+        "country": "",
+        "round": 15
       }
     }
   ]
