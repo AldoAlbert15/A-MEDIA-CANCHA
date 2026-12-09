@@ -1,456 +1,8 @@
 {
-  "date": "2026-12-08",
-  "updated_at": "2026-12-08T13:40:05.199987-05:00",
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T06:35:58.825550-05:00",
   "source": "football-data.org",
   "matches": [
-    {
-      "fixture": {
-        "id": 560614,
-        "date": "2026-10-24T11:30:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 58,
-          "name": "Aston Villa FC",
-          "logo": "https://crests.football-data.org/58.png"
-        },
-        "away": {
-          "id": 65,
-          "name": "Manchester City FC",
-          "logo": "https://crests.football-data.org/65.png"
-        }
-      },
-      "goals": {
-        "home": 2,
-        "away": 1
-      },
-      "league": {
-        "id": "PL",
-        "name": "Premier League",
-        "country": "",
-        "round": 8
-      }
-    },
-    {
-      "fixture": {
-        "id": 558560,
-        "date": "2026-10-24T13:00:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 104,
-          "name": "Cagliari Calcio",
-          "logo": "https://crests.football-data.org/104.png"
-        },
-        "away": {
-          "id": 103,
-          "name": "Bologna FC 1909",
-          "logo": "https://crests.football-data.org/103.png"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 2
-      },
-      "league": {
-        "id": "SA",
-        "name": "Serie A",
-        "country": "",
-        "round": 8
-      }
-    },
-    {
-      "fixture": {
-        "id": 558561,
-        "date": "2026-10-24T13:00:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 7397,
-          "name": "Como 1907",
-          "logo": "https://crests.football-data.org/7397.png"
-        },
-        "away": {
-          "id": 471,
-          "name": "US Sassuolo Calcio",
-          "logo": "https://crests.football-data.org/471.png"
-        }
-      },
-      "goals": {
-        "home": 2,
-        "away": 0
-      },
-      "league": {
-        "id": "SA",
-        "name": "Serie A",
-        "country": "",
-        "round": 8
-      }
-    },
-    {
-      "fixture": {
-        "id": 565830,
-        "date": "2026-10-24T13:30:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 15,
-          "name": "1. FSV Mainz 05",
-          "logo": "https://crests.football-data.org/15.png"
-        },
-        "away": {
-          "id": 12,
-          "name": "SV Werder Bremen",
-          "logo": "https://crests.football-data.org/12.png"
-        }
-      },
-      "goals": {
-        "home": 2,
-        "away": 3
-      },
-      "league": {
-        "id": "BL1",
-        "name": "Bundesliga",
-        "country": "",
-        "round": 7
-      }
-    },
-    {
-      "fixture": {
-        "id": 565831,
-        "date": "2026-10-24T13:30:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 1,
-          "name": "1. FC Köln",
-          "logo": "https://crests.football-data.org/1.png"
-        },
-        "away": {
-          "id": 6,
-          "name": "FC Schalke 04",
-          "logo": "https://crests.football-data.org/6.png"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "BL1",
-        "name": "Bundesliga",
-        "country": "",
-        "round": 7
-      }
-    },
-    {
-      "fixture": {
-        "id": 565832,
-        "date": "2026-10-24T13:30:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 721,
-          "name": "RB Leipzig",
-          "logo": "https://crests.football-data.org/721.png"
-        },
-        "away": {
-          "id": 719,
-          "name": "SV 07 Elversberg",
-          "logo": "https://crests.football-data.org/719.png"
-        }
-      },
-      "goals": {
-        "home": 4,
-        "away": 0
-      },
-      "league": {
-        "id": "BL1",
-        "name": "Bundesliga",
-        "country": "",
-        "round": 7
-      }
-    },
-    {
-      "fixture": {
-        "id": 565834,
-        "date": "2026-10-24T13:30:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 29,
-          "name": "SC Paderborn 07",
-          "logo": "https://crests.football-data.org/29.png"
-        },
-        "away": {
-          "id": 7,
-          "name": "Hamburger SV",
-          "logo": "https://crests.football-data.org/7.png"
-        }
-      },
-      "goals": {
-        "home": 1,
-        "away": 0
-      },
-      "league": {
-        "id": "BL1",
-        "name": "Bundesliga",
-        "country": "",
-        "round": 7
-      }
-    },
-    {
-      "fixture": {
-        "id": 565838,
-        "date": "2026-10-24T13:30:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 16,
-          "name": "FC Augsburg",
-          "logo": "https://crests.football-data.org/16.png"
-        },
-        "away": {
-          "id": 28,
-          "name": "1. FC Union Berlin",
-          "logo": "https://crests.football-data.org/28.png"
-        }
-      },
-      "goals": {
-        "home": 1,
-        "away": 1
-      },
-      "league": {
-        "id": "BL1",
-        "name": "Bundesliga",
-        "country": "",
-        "round": 7
-      }
-    },
-    {
-      "fixture": {
-        "id": 560616,
-        "date": "2026-10-24T14:00:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 57,
-          "name": "Arsenal FC",
-          "logo": "https://crests.football-data.org/57.png"
-        },
-        "away": {
-          "id": 62,
-          "name": "Everton FC",
-          "logo": "https://crests.football-data.org/62.png"
-        }
-      },
-      "goals": {
-        "home": 2,
-        "away": 0
-      },
-      "league": {
-        "id": "PL",
-        "name": "Premier League",
-        "country": "",
-        "round": 8
-      }
-    },
-    {
-      "fixture": {
-        "id": 560618,
-        "date": "2026-10-24T14:00:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 1076,
-          "name": "Coventry City FC",
-          "logo": "https://crests.football-data.org/1076.png"
-        },
-        "away": {
-          "id": 63,
-          "name": "Fulham FC",
-          "logo": "https://crests.football-data.org/63.png"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 1
-      },
-      "league": {
-        "id": "PL",
-        "name": "Premier League",
-        "country": "",
-        "round": 8
-      }
-    },
-    {
-      "fixture": {
-        "id": 558564,
-        "date": "2026-10-24T16:00:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 113,
-          "name": "SSC Napoli",
-          "logo": "https://crests.football-data.org/113.png"
-        },
-        "away": {
-          "id": 100,
-          "name": "AS Roma",
-          "logo": "https://crests.football-data.org/100.png"
-        }
-      },
-      "goals": {
-        "home": 3,
-        "away": 3
-      },
-      "league": {
-        "id": "SA",
-        "name": "Serie A",
-        "country": "",
-        "round": 8
-      }
-    },
-    {
-      "fixture": {
-        "id": 565837,
-        "date": "2026-10-24T16:30:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 4,
-          "name": "Borussia Dortmund",
-          "logo": "https://crests.football-data.org/4.png"
-        },
-        "away": {
-          "id": 19,
-          "name": "Eintracht Frankfurt",
-          "logo": "https://crests.football-data.org/19.png"
-        }
-      },
-      "goals": {
-        "home": 1,
-        "away": 0
-      },
-      "league": {
-        "id": "BL1",
-        "name": "Bundesliga",
-        "country": "",
-        "round": 7
-      }
-    },
-    {
-      "fixture": {
-        "id": 560617,
-        "date": "2026-10-24T16:30:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 61,
-          "name": "Chelsea FC",
-          "logo": "https://crests.football-data.org/61.png"
-        },
-        "away": {
-          "id": 73,
-          "name": "Tottenham Hotspur FC",
-          "logo": "https://crests.football-data.org/73.png"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 2
-      },
-      "league": {
-        "id": "PL",
-        "name": "Premier League",
-        "country": "",
-        "round": 8
-      }
-    },
-    {
-      "fixture": {
-        "id": 558565,
-        "date": "2026-10-24T18:45:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 110,
-          "name": "SS Lazio",
-          "logo": "https://crests.football-data.org/110.png"
-        },
-        "away": {
-          "id": 112,
-          "name": "Parma Calcio 1913",
-          "logo": "https://crests.football-data.org/112.png"
-        }
-      },
-      "goals": {
-        "home": 2,
-        "away": 1
-      },
-      "league": {
-        "id": "SA",
-        "name": "Serie A",
-        "country": "",
-        "round": 8
-      }
-    },
     {
       "fixture": {
         "id": 558563,
@@ -7272,8 +6824,8 @@
         "id": 575413,
         "date": "2026-12-08T17:45:00Z",
         "status": {
-          "short": "HT",
-          "long": "PAUSED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -7289,8 +6841,8 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 1
+        "home": 4,
+        "away": 2
       },
       "league": {
         "id": "CL",
@@ -7304,8 +6856,8 @@
         "id": 575414,
         "date": "2026-12-08T17:45:00Z",
         "status": {
-          "short": "HT",
-          "long": "PAUSED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -7321,8 +6873,8 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 1
+        "home": 3,
+        "away": 2
       },
       "league": {
         "id": "CL",
@@ -7336,8 +6888,8 @@
         "id": 575415,
         "date": "2026-12-08T20:00:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -7353,8 +6905,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "league": {
         "id": "CL",
@@ -7368,8 +6920,8 @@
         "id": 575416,
         "date": "2026-12-08T20:00:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -7385,8 +6937,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "league": {
         "id": "CL",
@@ -7400,8 +6952,8 @@
         "id": 575417,
         "date": "2026-12-08T20:00:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -7417,8 +6969,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 5
       },
       "league": {
         "id": "CL",
@@ -7432,8 +6984,8 @@
         "id": 575418,
         "date": "2026-12-08T20:00:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -7449,8 +7001,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "league": {
         "id": "CL",
@@ -7464,8 +7016,8 @@
         "id": 575419,
         "date": "2026-12-08T20:00:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -7481,8 +7033,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "league": {
         "id": "CL",
@@ -7496,8 +7048,8 @@
         "id": 575420,
         "date": "2026-12-08T20:00:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -7513,8 +7065,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "league": {
         "id": "CL",
@@ -7528,8 +7080,8 @@
         "id": 575421,
         "date": "2026-12-08T20:00:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -7545,8 +7097,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 3
       },
       "league": {
         "id": "CL",
