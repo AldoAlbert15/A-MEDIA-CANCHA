@@ -1,72 +1,8 @@
 {
-  "date": "2026-12-13",
-  "updated_at": "2026-12-13T16:49:45.567217-05:00",
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14T09:21:48.317358-05:00",
   "source": "football-data.org",
   "matches": [
-    {
-      "fixture": {
-        "id": 558558,
-        "date": "2026-10-29T17:30:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 470,
-          "name": "Frosinone Calcio",
-          "logo": "https://crests.football-data.org/470.png"
-        },
-        "away": {
-          "id": 5890,
-          "name": "US Lecce",
-          "logo": "https://crests.football-data.org/5890.png"
-        }
-      },
-      "goals": {
-        "home": 5,
-        "away": 1
-      },
-      "league": {
-        "id": "SA",
-        "name": "Serie A",
-        "country": "",
-        "round": 9
-      }
-    },
-    {
-      "fixture": {
-        "id": 558551,
-        "date": "2026-10-29T19:45:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 99,
-          "name": "ACF Fiorentina",
-          "logo": "https://crests.football-data.org/99.png"
-        },
-        "away": {
-          "id": 102,
-          "name": "Atalanta BC",
-          "logo": "https://crests.football-data.org/102.png"
-        }
-      },
-      "goals": {
-        "home": 2,
-        "away": 2
-      },
-      "league": {
-        "id": "SA",
-        "name": "Serie A",
-        "country": "",
-        "round": 9
-      }
-    },
     {
       "fixture": {
         "id": 565846,
@@ -6760,8 +6696,8 @@
         "id": 565888,
         "date": "2026-12-11T19:30:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -6777,8 +6713,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 3
       },
       "league": {
         "id": "BL1",
@@ -6856,8 +6792,8 @@
         "id": 565884,
         "date": "2026-12-12T14:30:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -6873,8 +6809,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 4
       },
       "league": {
         "id": "BL1",
@@ -6888,8 +6824,8 @@
         "id": 565886,
         "date": "2026-12-12T14:30:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -6905,8 +6841,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "league": {
         "id": "BL1",
@@ -6920,8 +6856,8 @@
         "id": 565887,
         "date": "2026-12-12T14:30:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -6937,8 +6873,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 2
       },
       "league": {
         "id": "BL1",
@@ -6952,8 +6888,8 @@
         "id": 565890,
         "date": "2026-12-12T14:30:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -6969,8 +6905,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 1
       },
       "league": {
         "id": "BL1",
@@ -7112,8 +7048,8 @@
         "id": 565892,
         "date": "2026-12-12T17:30:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -7129,8 +7065,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "league": {
         "id": "BL1",
@@ -8575,6 +8511,38 @@
       "league": {
         "id": "SA",
         "name": "Serie A",
+        "country": "",
+        "round": 16
+      }
+    },
+    {
+      "fixture": {
+        "id": 560701,
+        "date": "2026-12-21T20:00:00Z",
+        "status": {
+          "short": "NS",
+          "long": "TIMED"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 61,
+          "name": "Chelsea FC",
+          "logo": "https://crests.football-data.org/61.png"
+        },
+        "away": {
+          "id": 58,
+          "name": "Aston Villa FC",
+          "logo": "https://crests.football-data.org/58.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "league": {
+        "id": "PL",
+        "name": "Premier League",
         "country": "",
         "round": 16
       }
