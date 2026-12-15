@@ -1,40 +1,8 @@
 {
-  "date": "2026-12-14",
-  "updated_at": "2026-12-14T09:21:48.317358-05:00",
+  "date": "2026-12-15",
+  "updated_at": "2026-12-15T09:02:28.474391-05:00",
   "source": "football-data.org",
   "matches": [
-    {
-      "fixture": {
-        "id": 565846,
-        "date": "2026-10-30T19:30:00Z",
-        "status": {
-          "short": "FT",
-          "long": "FINISHED"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 719,
-          "name": "SV 07 Elversberg",
-          "logo": "https://crests.football-data.org/719.png"
-        },
-        "away": {
-          "id": 15,
-          "name": "1. FSV Mainz 05",
-          "logo": "https://crests.football-data.org/15.png"
-        }
-      },
-      "goals": {
-        "home": 4,
-        "away": 1
-      },
-      "league": {
-        "id": "BL1",
-        "name": "Bundesliga",
-        "country": "",
-        "round": 8
-      }
-    },
     {
       "fixture": {
         "id": 560626,
