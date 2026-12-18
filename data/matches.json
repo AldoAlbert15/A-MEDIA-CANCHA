@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18T07:55:23.256968-05:00",
+  "updated_at": "2026-12-18T17:06:52.433596-05:00",
   "source": "football-data.org",
   "matches": [
     {
@@ -6696,8 +6696,8 @@
         "id": 558482,
         "date": "2026-12-18T17:30:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -6713,8 +6713,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 6
       },
       "league": {
         "id": "SA",
@@ -6728,8 +6728,8 @@
         "id": 565894,
         "date": "2026-12-18T19:30:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -6745,8 +6745,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "league": {
         "id": "BL1",
@@ -6760,8 +6760,8 @@
         "id": 558486,
         "date": "2026-12-18T19:45:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -6777,8 +6777,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 5
       },
       "league": {
         "id": "SA",
