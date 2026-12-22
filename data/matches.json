@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-21T10:38:43.407631-05:00",
+  "updated_at": "2026-12-21T19:44:10.935932-05:00",
   "source": "football-data.org",
   "matches": [
     {
@@ -7016,8 +7016,8 @@
         "id": 560701,
         "date": "2026-12-21T20:00:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -7033,8 +7033,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       },
       "league": {
         "id": "PL",
