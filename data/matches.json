@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "updated_at": "2026-12-24T18:01:32.694794-05:00",
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T01:17:43.179615-05:00",
   "source": "football-data.org",
   "matches": [
     {
@@ -6753,6 +6753,38 @@
         "name": "Premier League",
         "country": "",
         "round": 18
+      }
+    },
+    {
+      "fixture": {
+        "id": 560724,
+        "date": "2027-01-01T20:00:00Z",
+        "status": {
+          "short": "NS",
+          "long": "TIMED"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 341,
+          "name": "Leeds United FC",
+          "logo": "https://crests.football-data.org/341.png"
+        },
+        "away": {
+          "id": 62,
+          "name": "Everton FC",
+          "logo": "https://crests.football-data.org/62.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "league": {
+        "id": "PL",
+        "name": "Premier League",
+        "country": "",
+        "round": 19
       }
     }
   ]
