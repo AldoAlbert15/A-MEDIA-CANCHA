@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T08:19:43.571205-05:00",
+  "updated_at": "2026-12-26T16:57:43.486701-05:00",
   "source": "football-data.org",
   "matches": [
     {
@@ -6120,8 +6120,8 @@
         "id": 560702,
         "date": "2026-12-26T12:30:00Z",
         "status": {
-          "short": "LIVE",
-          "long": "IN_PLAY"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -6152,8 +6152,8 @@
         "id": 560705,
         "date": "2026-12-26T15:00:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -6169,8 +6169,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       },
       "league": {
         "id": "PL",
@@ -6184,8 +6184,8 @@
         "id": 560708,
         "date": "2026-12-26T15:00:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -6201,8 +6201,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 4
       },
       "league": {
         "id": "PL",
@@ -6216,8 +6216,8 @@
         "id": 560709,
         "date": "2026-12-26T15:00:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -6233,8 +6233,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "league": {
         "id": "PL",
@@ -6248,8 +6248,8 @@
         "id": 560711,
         "date": "2026-12-26T15:00:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -6265,8 +6265,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "league": {
         "id": "PL",
@@ -6280,8 +6280,8 @@
         "id": 560710,
         "date": "2026-12-26T17:30:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "FT",
+          "long": "FINISHED"
         }
       },
       "teams": {
@@ -6297,8 +6297,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "league": {
         "id": "PL",
@@ -6312,8 +6312,8 @@
         "id": 560707,
         "date": "2026-12-26T20:00:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "LIVE",
+          "long": "IN_PLAY"
         }
       },
       "teams": {
@@ -6329,8 +6329,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       },
       "league": {
         "id": "PL",
