@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T02:18:05.515960-05:00",
+  "updated_at": "2026-12-29T15:04:30.793805-05:00",
   "source": "football-data.org",
   "matches": [
     {
@@ -6440,8 +6440,8 @@
         "id": 560716,
         "date": "2026-12-29T19:30:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "LIVE",
+          "long": "IN_PLAY"
         }
       },
       "teams": {
@@ -6457,8 +6457,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "league": {
         "id": "PL",
@@ -6472,8 +6472,8 @@
         "id": 560719,
         "date": "2026-12-29T19:30:00Z",
         "status": {
-          "short": "NS",
-          "long": "TIMED"
+          "short": "LIVE",
+          "long": "IN_PLAY"
         }
       },
       "teams": {
@@ -6489,8 +6489,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "league": {
         "id": "PL",
