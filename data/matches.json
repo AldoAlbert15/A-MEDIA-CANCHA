@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "2026-12-31T14:56:36.104372-05:00",
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T02:06:06.858205-05:00",
   "source": "football-data.org",
   "matches": [
     {
@@ -8033,6 +8033,38 @@
         "name": "Premier League",
         "country": "",
         "round": 20
+      }
+    },
+    {
+      "fixture": {
+        "id": 565908,
+        "date": "2027-01-08T19:30:00Z",
+        "status": {
+          "short": "NS",
+          "long": "TIMED"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 4,
+          "name": "Borussia Dortmund",
+          "logo": "https://crests.football-data.org/4.png"
+        },
+        "away": {
+          "id": 15,
+          "name": "1. FSV Mainz 05",
+          "logo": "https://crests.football-data.org/15.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "league": {
+        "id": "BL1",
+        "name": "Bundesliga",
+        "country": "",
+        "round": 15
       }
     }
   ]
